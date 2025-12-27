@@ -1,3 +1,4 @@
+name: zmk-keyboard-o_numpad
 build:
   settings:
     board_root: .
